@@ -1,0 +1,26 @@
+# Environment variables
+.env
+.env*.local
+backend/.env
+frontend/.env
+frontend/.env.local
+
+# Python virtual environments
+.venv/
+backend/.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.py[cod]
+
+# Node / Next.js
+node_modules/
+frontend/node_modules/
+.next/
+frontend/.next/
+
+# Eval transient checkpoints and caches
+evals/*cache*.json
+evals/runs_checkpoint.json

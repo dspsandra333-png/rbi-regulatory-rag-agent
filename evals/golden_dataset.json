@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "question": "How much brokerage do registered brokers get for Relief or Savings Bonds, and when is it NOT paid?",
+    "ground_truth": "Registered brokers are paid brokerage at Rs. 0.50 (fifty paise) per Rs. 100 on applications tendered in Bond Ledger Account (BLA) form on behalf of clients bearing their stamp. No brokerage is payable if the broker is one of the investors/applicants.",
+    "source": "rbi_relief_savings_bonds.pdf",
+    "page": 3,
+    "unanswerable": false
+  },
+  {
+    "id": 2,
+    "question": "Within how many days must Receiving Offices settle brokerage claims for Relief/Savings Bonds?",
+    "ground_truth": "Receiving Offices must settle brokerage claims expeditiously and not later than 30 days from the date of subscription, before seeking reimbursement from RBI.",
+    "source": "rbi_relief_savings_bonds.pdf",
+    "page": 4,
+    "unanswerable": false
+  },
+  {
+    "id": 3,
+    "question": "Can an investor nominate an NRI in 7.75% Savings (Taxable) Bonds, 2018 compared to 8% Savings (Taxable) Bonds, 2003?",
+    "ground_truth": "Under 8% Savings (Taxable) Bonds, 2003, a sole holder or all joint holders can nominate an NRI (with remittances governed by FEMA 1999), whereas the nomination facility to NRIs is not available for the 7.75% Savings (Taxable) Bonds, 2018 Scheme.",
+    "source": "rbi_relief_savings_bonds.pdf",
+    "page": 5,
+    "unanswerable": false
+  },
+  {
+    "id": 4,
+    "question": "What are the RBI agency commission rates effective April 1, 2025 for physical receipts, e-mode receipts, pension payments, and payments other than pension?",
+    "ground_truth": "Effective April 01, 2025, agency commission rates are Rs. 40 per transaction for physical-mode receipts, Rs. 12 per transaction for e-mode receipts, Rs. 80 per transaction for pension payments, and 7 paise per Rs. 100 turnover for payments other than pension.",
+    "source": "rbi_agency_commission_2026.pdf",
+    "page": 9,
+    "unanswerable": false
+  },
+  {
+    "id": 5,
+    "question": "What is the cut-off time for agency banks to upload GST, ICEGATE, and TIN 2.0 luggage files in RBI's QPX/e-Kuber?",
+    "ground_truth": "Agency banks must upload luggage files in RBI's QPX/e-Kuber at or before 1800 hours on all days except Global Holidays, and no extension beyond 1800 hours is allowed.",
+    "source": "rbi_agency_commission_2026.pdf",
+    "page": 8,
+    "unanswerable": false
+  },
+  {
+    "id": 6,
+    "question": "What is the time window for agency banks to furnish quarterly agency commission claims to RBI?",
+    "ground_truth": "Agency banks must furnish their agency commission claims to RBI within 60 calendar days from the end of the quarter in which the transactions were conducted; later submissions must be accompanied by a formal explanation detailing reasons for delay.",
+    "source": "rbi_agency_commission_2026.pdf",
+    "page": 10,
+    "unanswerable": false
+  },
+  {
+    "id": 7,
+    "question": "what penalty interest do banks have to pay if they submit wrong agency commission claims?",
+    "ground_truth": "Agency banks are liable to pay penal interest at Bank Rate (as notified by RBI) plus 2% for any settled wrong agency commission claims.",
+    "source": "rbi_agency_commission_2026.pdf",
+    "page": 12,
+    "unanswerable": false
+  },
+  {
+    "id": 8,
+    "question": "What is the cap on pension transactions per pensioner per financial year eligible for agency commission, and how are late-start arrears treated?",
+    "ground_truth": "Eligible transactions must not exceed 14 per pensioner per financial year (12 monthly net pension credits plus a maximum of 2 Dearness Relief arrear credits). Arrears due to late start or restart of pension qualify as a single credit transaction.",
+    "source": "rbi_agency_commission_2026.pdf",
+    "page": 11,
+    "unanswerable": false
+  },
+  {
+    "id": 9,
+    "question": "When two agency banks share the work of a government transaction, how is the agency commission split between them?",
+    "ground_truth": "When transaction work is shared between two agency banks, the agency commission is shared in the proportion of 75%:25% (75% to the dealing branch passing scrolls/documents on, and 25% to the receiving branch accounting and dispatching them to PAOs/Treasuries).",
+    "source": "rbi_agency_commission_2026.pdf",
+    "page": 11,
+    "unanswerable": false
+  },
+  {
+    "id": 10,
+    "question": "bro if a bank delays my govt pension due to their mistake, how much extra interest do they pay and do I need to file a claim?",
+    "ground_truth": "If a delay in crediting pension or arrears is caused by an agency bank's error, the bank must compensate the pensioner at a fixed interest rate of 8 per cent per annum for the delay period after the due date, credited automatically without any claim from the pensioner.",
+    "source": "rbi_govt_pension_disbursement_2026.pdf",
+    "page": 13,
+    "unanswerable": false
+  },
+  {
+    "id": 11,
+    "question": "What is Jeevan Pramaan and what are agency banks required to do for life certificates and acknowledgements?",
+    "ground_truth": "Jeevan Pramaan is a digital life certificate launched by CPAO (Ministry of Finance) based on Aadhaar Biometric Authentication. Agency banks must implement it across branches, create awareness with website FAQs/links, and mandatorily issue signed or digital/CBS acknowledgements for life certificates received.",
+    "source": "rbi_govt_pension_disbursement_2026.pdf",
+    "page": 10,
+    "unanswerable": false
+  },
+  {
+    "id": 12,
+    "question": "Under Annex III, what three recovery methods in order of preference can an agency bank use for excess pension paid due to bank-attributed errors?",
+    "ground_truth": "After issuing written notice of the error and proposed recovery, Annex III allows recovery in order of preference via: (i) Available Balance Method (surplus over a minimum protected amount), (ii) Percentage of Pension Method (agreed deduction such as 10-25% of monthly pension), and (iii) Pensioner-Requested Method (lump-sum or customized instalments).",
+    "source": "rbi_govt_pension_disbursement_2026.pdf",
+    "page": 21,
+    "unanswerable": false
+  },
+  {
+    "id": 13,
+    "question": "What is the GST rate on electric cars in India?",
+    "ground_truth": "Not available in the provided RBI Master Directions; the system should refuse to answer.",
+    "source": null,
+    "page": null,
+    "unanswerable": true
+  },
+  {
+    "id": 14,
+    "question": "What is the current NPCI daily transaction limit for UPI payments in India?",
+    "ground_truth": "Not available in the provided RBI Master Directions; the system should refuse to answer.",
+    "source": null,
+    "page": null,
+    "unanswerable": true
+  },
+  {
+    "id": 15,
+    "question": "What is the flat income tax rate on cryptocurrency gains in India under Section 115BBH?",
+    "ground_truth": "Not available in the provided RBI Master Directions; the system should refuse to answer.",
+    "source": null,
+    "page": null,
+    "unanswerable": true
+  }
+]
