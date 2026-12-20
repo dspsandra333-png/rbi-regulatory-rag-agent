@@ -680,7 +680,7 @@ export default function HomePage() {
             {!result && !loading && !error && (
               <div className="rounded-xl border border-dashed border-[#E2E8F0] bg-white/70 p-8 text-center">
                 <p className="text-sm font-medium text-[#0F172A]">
-                  Ask a question across the 3 RBI Master Directions
+                  Ask a question across the {pdfs.length} RBI Master Directions
                 </p>
                 <p className="mt-1 text-xs text-[#64748B]">
                   Every answer is graded for relevance, verified claim-by-claim, and linked directly

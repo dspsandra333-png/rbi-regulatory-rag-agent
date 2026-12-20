@@ -6,8 +6,8 @@ A domain-specific **Agentic RAG** research workbench built on **LangGraph**, **S
 
 ## Live Demo & Architecture
 
-- **Frontend (Vercel):** _Coming Soon — Add your Vercel URL here after deployment_
-- **Backend API (Render):** _Coming Soon — Add your Render service URL here after deployment_
+- **Live Frontend (Vercel):** https://rbi-regulatory-rag-agent.vercel.app
+- **Live Backend API (Render):** https://rbi-regulatory-rag-agent.onrender.com
 
 ```mermaid
 flowchart TD
